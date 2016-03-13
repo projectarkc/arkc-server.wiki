@@ -24,6 +24,8 @@ ArkC VPS版 快速上手教程
 * 您能够在拥有公网IP地址的路由器（一台或者多台）上面设置NAT规则，使你的计算机的某个端口能够被外部服务器连接。或者，你位于单层NAT内，且路由器支持有效的UPnP技术，ArkC可以动态生成UPnP规则。
 
 
+如果需要部署独立的服务端，一般而言需要一个服务器的root权限。
+
 我们已知在有一些ISP处无法获得上述的网络条件。如果你在任何一个场合均无法设置这样的服务，ArkC可能无法帮助您。
 
 由于技术上的局限，我们只能够保证适合ArkC的人能够从中获益。我们无时无刻不在寻找解决方案，但是最好的方案是中国大陆引进IPv6，解决IP地址资源分批不足的问题。
@@ -33,3 +35,6 @@ ArkC VPS版 快速上手教程
 
 
 [服务端教程](https://github.com/projectarkc/arkc-server/wiki/%E5%A6%82%E4%BD%95%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E5%99%A8)
+
+
+[客户端教程](https://github.com/projectarkc/arkc-client/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%AE%A2%E6%88%B7%E7%AB%AF)
