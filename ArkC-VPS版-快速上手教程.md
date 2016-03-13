@@ -31,7 +31,7 @@ ArkC VPS版 快速上手教程
 由于技术上的局限，我们只能够保证适合ArkC的人能够从中获益。我们无时无刻不在寻找解决方案，但是最好的方案是中国大陆引进IPv6，解决IP地址资源分批不足的问题。
 
 
-# 开始部署
+## 开始部署
 
 
 [服务端教程](https://github.com/projectarkc/arkc-server/wiki/%E5%A6%82%E4%BD%95%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E5%99%A8)
