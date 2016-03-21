@@ -38,3 +38,12 @@ ArkC VPS版 快速上手教程
 
 
 [客户端教程](https://github.com/projectarkc/arkc-client/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%AE%A2%E6%88%B7%E7%AB%AF)
+
+
+## 理解ArkC的原理
+
+
+可以参考我们的README文件和源代码。
+
+
+这里有一份简短的[介绍](https://github.com/projectarkc/arkc-client/wiki/ArkC协议)
